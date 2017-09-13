@@ -1,1 +1,1 @@
-Welcome to the shepherd wiki!
+Este proyecto consiste en la descripción y diseño de un electrificador de cercas, comúnmente llamado pastor eléctrico dado que su uso principal consiste en la electrificación de recintos para ganado y/o animales de compañía.
