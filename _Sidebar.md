@@ -2,4 +2,4 @@
 + [01.-Normativa](https://github.com/jmmarino2/shepherd/wiki/01.-Normativa)
 + [02.-Diagrama-de-bloques-de-un-electrificador](https://github.com/jmmarino2/shepherd/wiki/02.-Diagrama-de-bloques-de-un-electrificador)
 + [03.-Diseño-de-un-electrificador-a-240VAC](https://github.com/jmmarino2/shepherd/wiki/03.-Diseño-de-un-electrificador-a-240VAC)
-+ [03.01-Aconaquetebotou](https://github.com/jmmarino2/shepherd/wiki/)
+* [03.01-Aconaquetebotou](https://github.com/jmmarino2/shepherd/wiki/)
